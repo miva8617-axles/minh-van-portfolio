@@ -8,7 +8,7 @@
   const panel=document.createElement('aside');
   panel.className='editor-panel';
   panel.hidden=true;
-  panel.innerHTML='<h3>Portfolio Editor</h3><p>Chọn nội dung trên trang để chỉnh sửa. Bản lưu nằm trong trình duyệt này, không tự ghi lên GitHub.</p><div class="editor-actions"><button class="save">Lưu thay đổi</button><button class="export">Tải JSON</button><button class="reset">Khôi phục</button><button class="close">Đóng</button></div><div class="editor-status" aria-live="polite"></div>';
+  panel.innerHTML='<h3>Portfolio Editor</h3><p>Chọn nội dung trên trang để chỉnh sửa. Bản lưu nằm trong trình duyệt này, không tự ghi lên GitHub.</p><div class="editor-actions"><button class="edit">Bật sửa chữ</button><button class="save">Lưu thay đổi</button><button class="export">Tải JSON</button><button class="reset">Khôi phục</button><button class="close">Đóng</button></div><div class="editor-status" aria-live="polite"></div>';
   document.body.append(panel);
   launch.hidden=false;
   launch.addEventListener('click',()=>{panel.hidden=!panel.hidden;});
@@ -32,6 +32,7 @@
     active=false;
     document.querySelectorAll('[data-i18n]').forEach(el=>el.removeAttribute('contenteditable'));
   }
+  panel.querySelector('.edit').addEventListener('click',enable);
   panel.querySelector('.save').addEventListener('click',()=>{
     const lang=document.documentElement.lang||'vi',edits=read(lang);
     document.querySelectorAll('[data-i18n]').forEach(el=>{edits[el.dataset.i18n]=el.innerHTML;});
@@ -51,8 +52,7 @@
     location.reload();
   });
   panel.querySelector('.close').addEventListener('click',()=>{disable();panel.hidden=true;});
-  launch.addEventListener('dblclick',enable);
-  launch.title='Mở bảng chỉnh sửa; nhấn đúp để bật chỉnh sửa chữ';
+  launch.title='Mở bảng chỉnh sửa nội dung';
   document.addEventListener('mv:languagechange',apply);
   apply();
   // Click the Edit button twice to enter content editing mode.
