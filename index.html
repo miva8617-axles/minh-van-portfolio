@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f6f7">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="Văn Công Minh — Senior Digital Marketing Manager. Marketing strategy, performance growth, brand and creative technology.">
   <title>MINH VAN® — Digital Marketing & Growth</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,6 +13,7 @@
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script defer src="script.js"></script>
+  <script defer src="editor.js"></script>
 </head>
 <body>
   <div class="noise" aria-hidden="true"></div>
@@ -22,10 +23,11 @@
     <nav class="desktop-nav" aria-label="Main navigation">
       <a href="#about" data-i18n="navAbout">Giới thiệu</a><a href="#work" data-i18n="navWork">Dự án</a><a href="#experience" data-i18n="navExperience">Kinh nghiệm</a><a href="#contact" data-i18n="navContact">Liên hệ</a>
     </nav>
-    <div class="header-actions"><button class="lang-toggle" type="button" aria-label="Switch language">EN</button><a class="header-cta" href="#contact"><span data-i18n="letsTalk">Kết nối</span><span aria-hidden="true">↗</span></a><button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button></div>
+    <div class="header-actions"><button class="editor-launch" type="button" hidden>EDIT</button><button class="lang-toggle" type="button" aria-label="Switch language">EN</button><a class="header-cta" href="#contact"><span data-i18n="letsTalk">Kết nối</span><span aria-hidden="true">↗</span></a><button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button></div>
   </header>
   <main>
     <section class="hero section-pad" id="home">
+      <div class="hero-ribbon-band" aria-hidden="true"><span class="band-silver"></span><span class="band-black"></span><span class="band-red"></span><span class="band-highlight"></span><span class="band-slashes">///</span></div>
       <div class="hero-grid">
         <div class="hero-copy">
           <div class="eyebrow reveal"><span class="status-dot"></span><span data-i18n="heroEyebrow">SẴN SÀNG CHO CƠ HỘI MỚI · TP. HỒ CHÍ MINH</span></div>
@@ -60,9 +62,9 @@
     <section class="work-section section-pad" id="work">
       <div class="section-top"><div><div class="section-kicker reveal"><span>02 /</span><span data-i18n="workKicker">DỰ ÁN TIÊU BIỂU</span></div><h2 class="section-heading reveal" data-i18n="workTitle">Một vài dấu ấn<br><em>đã triển khai.</em></h2></div><p class="section-side-note reveal" data-i18n="workNote">Từ thương mại điện tử đến cộng đồng, mỗi dự án là một bài toán về chiến lược, con người và tăng trưởng.</p></div>
       <div class="project-list">
-        <article class="project-card project-large reveal"><div class="project-visual visual-capri"><div class="visual-top"><span>CASE 001 / COMMERCE</span><span>2022 — 2026</span></div><div class="visual-word">CAPRI<span>®</span></div><div class="visual-sub">HOME APPLIANCES · DIGITAL GROWTH</div><div class="visual-product product-one"></div><div class="visual-product product-two"></div><div class="visual-lines"></div></div><div class="project-info"><div><span class="project-type" data-i18n="capriType">THƯƠNG HIỆU / B2C GROWTH</span><h3>Capri VietNam</h3><p data-i18n="capriDesc">Chiến lược marketing đa kênh, phát triển thương mại điện tử và kế hoạch tăng trưởng bán lẻ trực tuyến.</p></div><span class="project-arrow">↗</span></div></article>
-        <article class="project-card reveal"><div class="project-visual visual-pffc"><div class="visual-top"><span>CASE 002 / COMMUNITY</span><span>2017 — NOW</span></div><div class="pffc-word">PHOENIX<br><em>FIRE FC</em></div><div class="pffc-ball"></div><div class="pffc-lines"></div><span class="visual-tag">COMMUNITY · CONTENT · SOCIAL</span></div><div class="project-info"><div><span class="project-type" data-i18n="pffcType">THỂ THAO / CỘNG ĐỒNG</span><h3>Phoenix Fire FC</h3><p data-i18n="pffcDesc">Xây dựng thương hiệu đội bóng, phát triển nội dung và cộng đồng trên các nền tảng số.</p></div><span class="project-arrow">↗</span></div></article>
-        <article class="project-card reveal"><div class="project-visual visual-football"><div class="visual-top"><span>CASE 003 / DIGITAL PLATFORM</span><span>ONGOING</span></div><div class="football-word">BÓNG ĐÁ<br><span>PHONG TRÀO</span></div><div class="stadium-glow"></div><div class="visual-tag">CONTENT ECOSYSTEM · COMMUNITY</div></div><div class="project-info"><div><span class="project-type" data-i18n="footballType">NỀN TẢNG / CỘNG ĐỒNG</span><h3>CapKeoSaiGon</h3><p data-i18n="footballDesc">Định hướng phát triển hệ sinh thái nội dung và kết nối cộng đồng bóng đá phong trào.</p></div><span class="project-arrow">↗</span></div></article>
+        <article class="project-card project-large reveal" data-project="capri"><div class="project-visual visual-capri"><div class="visual-top"><span>CASE 001 / COMMERCE</span><span>2022 — 2026</span></div><div class="visual-word">CAPRI<span>®</span></div><div class="visual-sub">HOME APPLIANCES · DIGITAL GROWTH</div><div class="visual-product product-one"></div><div class="visual-product product-two"></div><div class="visual-lines"></div></div><div class="project-info"><div><span class="project-type" data-i18n="capriType">THƯƠNG HIỆU / B2C GROWTH</span><h3>Capri VietNam</h3><p data-i18n="capriDesc">Chiến lược marketing đa kênh, phát triển thương mại điện tử và kế hoạch tăng trưởng bán lẻ trực tuyến.</p></div><span class="project-arrow">↗</span></div></article>
+        <article class="project-card reveal" data-project="pffc"><div class="project-visual visual-pffc"><div class="visual-top"><span>CASE 002 / COMMUNITY</span><span>2017 — NOW</span></div><div class="pffc-word">PHOENIX<br><em>FIRE FC</em></div><div class="pffc-ball"></div><div class="pffc-lines"></div><span class="visual-tag">COMMUNITY · CONTENT · SOCIAL</span></div><div class="project-info"><div><span class="project-type" data-i18n="pffcType">THỂ THAO / CỘNG ĐỒNG</span><h3>Phoenix Fire FC</h3><p data-i18n="pffcDesc">Xây dựng thương hiệu đội bóng, phát triển nội dung và cộng đồng trên các nền tảng số.</p></div><span class="project-arrow">↗</span></div></article>
+        <article class="project-card reveal" data-project="capkeo"><div class="project-visual visual-football"><div class="visual-top"><span>CASE 003 / DIGITAL PLATFORM</span><span>ONGOING</span></div><div class="football-word">BÓNG ĐÁ<br><span>PHONG TRÀO</span></div><div class="stadium-glow"></div><div class="visual-tag">CONTENT ECOSYSTEM · COMMUNITY</div></div><div class="project-info"><div><span class="project-type" data-i18n="footballType">NỀN TẢNG / CỘNG ĐỒNG</span><h3>CapKeoSaiGon</h3><p data-i18n="footballDesc">Định hướng phát triển hệ sinh thái nội dung và kết nối cộng đồng bóng đá phong trào.</p></div><span class="project-arrow">↗</span></div></article>
       </div>
       <p class="project-disclaimer" data-i18n="projectDisclaimer">* Các dự án được giới thiệu dưới góc độ vai trò và kinh nghiệm triển khai; số liệu chi tiết sẽ được bổ sung khi có dữ liệu công bố phù hợp.</p>
     </section>
@@ -84,5 +86,6 @@
 
     <section class="contact-section section-pad" id="contact"><div class="contact-ribbon" aria-hidden="true"></div><div class="section-kicker reveal"><span>05 /</span><span data-i18n="contactKicker">KẾT NỐI</span></div><div class="contact-inner"><h2 class="contact-title reveal" data-i18n="contactTitle">CÙNG TẠO RA<br><em>ĐIỀU ĐÁNG KỂ.</em></h2><div class="contact-bottom reveal"><div><p data-i18n="contactText">Tôi luôn sẵn sàng trao đổi về cơ hội nghề nghiệp, dự án marketing và hợp tác phát triển thương hiệu.</p><a class="email-link" href="mailto:miva8617@gmail.com">miva8617@gmail.com <span>↗</span></a></div><div class="social-links"><a href="https://www.facebook.com/minh.van171/" target="_blank" rel="noopener">Facebook <span>↗</span></a><a href="https://www.youtube.com/@vancongminh" target="_blank" rel="noopener">YouTube <span>↗</span></a><a href="https://www.tiktok.com/@thantienzuize" target="_blank" rel="noopener">TikTok <span>↗</span></a></div></div></div><footer class="site-footer"><span>© <span id="year"></span> VĂN CÔNG MINH / MV®</span><span>DESIGNED FOR IMPACT <b>✳</b></span><a href="#home" data-i18n="backTop">Về đầu trang ↑</a></footer></section>
   </main>
+  <dialog class="case-dialog" id="caseDialog" aria-labelledby="caseTitle"><button class="case-close" type="button" aria-label="Close case study">×</button><p class="case-eyebrow" id="caseEyebrow">CASE STUDY</p><h2 id="caseTitle"></h2><p id="caseSummary"></p><div class="case-detail-grid"><div><b>ROLE / VAI TRÒ</b><p id="caseRole"></p></div><div><b>FOCUS / TRỌNG TÂM</b><p id="caseFocus"></p></div></div><p class="case-note">Thông tin mô tả vai trò và phạm vi công việc; không đại diện cho kết quả KPI đã kiểm chứng.</p></dialog>
 </body>
 </html>

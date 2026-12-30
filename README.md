@@ -1,50 +1,65 @@
-# MINH VAN® — Portfolio 1.0
+# MINH VAN® — Portfolio 2.0
 
-A bilingual Vietnamese/English personal portfolio built with plain HTML, CSS and JavaScript. The visual identity is Dark Executive: deep black, crimson red and metallic silver, with a sporty geometric ribbon motif and GSAP motion.
+Bilingual personal portfolio for Văn Công Minh, built with HTML, CSS and vanilla JavaScript, with GSAP enhancements. Designed for GitHub Pages and aligned with the white / crimson / black / silver Sporty Executive identity.
+
+## Stack
+
+- HTML5 + CSS3 + vanilla JavaScript
+- GSAP 3 + ScrollTrigger via CDN
+- Responsive layouts and reduced-motion support
+- GitHub Pages static hosting (no build step)
 
 ## Files
 
-- `index.html` — page structure and editable content
-- `styles.css` — layout, responsive design, colors, typography and ribbon artwork
-- `script.js` — language switch, mobile navigation, scroll progress and GSAP animations
-- `assets/` — reserved for your own portrait, project photos, CV PDF and future assets
+- `index.html` — page structure and portfolio sections
+- `styles.css` — design tokens, responsive layout, ribbon and interaction styles
+- `script.js` — Vietnamese/English content, navigation, GSAP motion and project case-study modal
+- `editor.js` — optional local visual content editor
+- `assets/` — add approved portrait, project imagery and downloadable CV here
 
-## Preview locally
+## Preview
 
-1. Extract the ZIP.
-2. Open the folder in VS Code.
-3. Run `index.html` with the Live Server extension, or open it directly in a browser.
+Open `index.html` directly or use VS Code Live Server. GSAP and Google Fonts require an internet connection; the page retains its core layout and CSS artwork if the CDN is unavailable.
 
-GSAP and Google Fonts load from CDNs, so internet access is needed for those enhancements. The site still has its core layout and CSS ribbon artwork without GSAP.
+## Visual editor
 
-## Publish with GitHub Pages (free)
+Open the deployed site with `?edit=1`, for example:
 
-1. Sign in to GitHub and create a **Public** repository named `minh-van-portfolio` (or any name you prefer).
-2. Upload `index.html`, `styles.css`, `script.js`, `README.md` and the `assets` folder to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, select **Deploy from a branch**.
-5. Select branch `main`, folder `/ (root)`, then Save.
-6. Wait for the deployment. Your site URL will be `https://YOUR-USERNAME.github.io/minh-van-portfolio/`.
+`https://miva8617-axles.github.io/minh-van-portfolio/?edit=1`
 
-For a user-site URL `https://YOUR-USERNAME.github.io/`, name the repository exactly `YOUR-USERNAME.github.io`.
+1. Select **EDIT** in the header.
+2. Choose **Bật sửa chữ**.
+3. Click text elements that have a language key and edit them inline.
+4. Choose **Lưu thay đổi** to save overrides in this browser's local storage.
+5. Choose **Tải JSON** to export the edited content.
 
-## Edit content
+Important: the editor is a browser-local helper, not a CMS. It does not write to GitHub or publish changes. To make edits public, use the exported JSON as a reference and update the source translations in `script.js`, then commit and push.
 
-- Most visible text is in `index.html`.
-- Vietnamese and English strings are in the `translations` object at the top of `script.js`.
-- Colors are CSS variables at the top of `styles.css` (`--red`, `--bg`, etc.).
-- Replace the CSS-built project artwork with real photos by adding image files to `assets/` and updating each `.project-visual` in `index.html`.
-- Add your portrait and downloadable CV in `assets/` when ready.
+## Bilingual content
 
-## Important content notes
+Vietnamese and English copy is maintained in the `translations` object in `script.js`. Text elements use `data-i18n` keys. Update both language entries when editing shared content.
 
-- The project cards are visual case-study placeholders, not verified performance claims.
-- The timeline is based on the career details currently available. Verify dates, company names and role titles before publishing publicly.
-- Social links and email are editable in `index.html`.
+## Projects and case studies
 
-## Suggested next improvements
+Project cards open a case-study dialog. Descriptions are qualitative and based on the current portfolio content. Add only approved, verifiable performance metrics and screenshots; do not publish confidential client information.
 
-1. Add a professional portrait and 3–5 approved project screenshots.
-2. Add a downloadable PDF CV and a detailed case-study page for each project.
-3. Add a LinkedIn URL once the preferred public profile URL is confirmed.
-4. Add privacy-friendly analytics only if needed.
+## GitHub Pages
+
+1. Open repository **Settings → Pages**.
+2. Choose **Deploy from a branch**.
+3. Select `main` and `/(root)`.
+4. Save and wait for the Pages deployment workflow.
+
+The current development branch is `portfolio-v2-executive`. Merge its pull request into `main` to publish Portfolio 2.0.
+
+## Accessibility and performance
+
+- Responsive breakpoints for desktop, tablet and mobile.
+- Keyboard-accessible project dialogs.
+- `prefers-reduced-motion` handling.
+- No framework or build dependency.
+- GSAP and fonts are loaded from third-party CDNs.
+
+## Content verification checklist
+
+Before public release, verify role titles, employer names, dates, social URLs and email address. Replace illustrative project artwork with approved images when available. Add a PDF CV and portrait under `assets/` only after selecting the final files.
