@@ -27,6 +27,7 @@ function setLanguage(lang){
   });
   langButton.textContent = lang === 'vi' ? 'EN' : 'VI';
   langButton.setAttribute('aria-label', lang === 'vi' ? 'Switch to English' : 'Chuyển sang tiếng Việt');
+  document.dispatchEvent(new CustomEvent('mv:languagechange',{detail:{lang}}));
 }
 langButton.addEventListener('click',()=>setLanguage(currentLang === 'vi' ? 'en' : 'vi'));
 
@@ -56,3 +57,50 @@ if(window.gsap){
   gsap.to('.contact-ribbon',{xPercent:-12,ease:'none',scrollTrigger:{trigger:'.contact-section',start:'top bottom',end:'bottom top',scrub:1}});
 }
 setLanguage('vi');
+
+
+/* Portfolio 2.0: case studies, richer motion and graceful fallbacks */
+const caseStudies = {
+  capri: {
+    vi:{eyebrow:'CASE 001 / THƯƠNG HIỆU & B2C',title:'Capri VietNam',summary:'Phát triển định hướng marketing đa kênh cho ngành hàng thiết bị nhà bếp, kết nối thương hiệu, digital acquisition và thương mại điện tử bán lẻ.',role:'Trưởng phòng Marketing; hoạch định chiến lược, quản lý ngân sách và KPI, phối hợp Sales, xây dựng hệ thống digital.',focus:'Meta Ads · Google Ads · TikTok · SEO · Website · E-commerce · Team coordination'},
+    en:{eyebrow:'CASE 001 / BRAND & B2C',title:'Capri VietNam',summary:'Multi-channel marketing direction for kitchen appliances, connecting brand building, digital acquisition and retail e-commerce.',role:'Marketing Manager; strategy, budget and KPI management, Sales alignment and digital ecosystem development.',focus:'Meta Ads · Google Ads · TikTok · SEO · Website · E-commerce · Team coordination'}
+  },
+  pffc: {
+    vi:{eyebrow:'CASE 002 / THỂ THAO & CỘNG ĐỒNG',title:'Phoenix Fire FC',summary:'Xây dựng thương hiệu đội bóng nữ, phát triển nội dung và cộng đồng trên các nền tảng số, kết nối hoạt động thể thao và sự kiện.',role:'Founder & Manager; định hướng thương hiệu, tổ chức hoạt động, phát triển nội dung và điều phối cộng đồng.',focus:'Personal branding · Social content · TikTok · Facebook · YouTube · Community'},
+    en:{eyebrow:'CASE 002 / SPORTS & COMMUNITY',title:'Phoenix Fire FC',summary:'Building a women’s football club brand, growing digital content and community, and connecting sports activities with events.',role:'Founder & Manager; brand direction, activity planning, content development and community coordination.',focus:'Personal branding · Social content · TikTok · Facebook · YouTube · Community'}
+  },
+  capkeo: {
+    vi:{eyebrow:'CASE 003 / NỀN TẢNG CỘNG ĐỒNG',title:'CapKeoSaiGon',summary:'Định hướng xây dựng hệ sinh thái nội dung và nền tảng kết nối cộng đồng bóng đá phong trào.',role:'Founder & Manager; định hướng sản phẩm, nội dung, truyền thông và phát triển cộng đồng.',focus:'Content ecosystem · Community growth · Website · Social media'},
+    en:{eyebrow:'CASE 003 / COMMUNITY PLATFORM',title:'CapKeoSaiGon',summary:'Developing a content ecosystem and a platform to connect the grassroots football community.',role:'Founder & Manager; product direction, content, communications and community development.',focus:'Content ecosystem · Community growth · Website · Social media'}
+  }
+};
+const caseDialog=document.querySelector('#caseDialog');
+document.querySelectorAll('[data-project]').forEach(card=>{
+  card.setAttribute('tabindex','0');
+  card.setAttribute('role','button');
+  card.setAttribute('aria-label','Open project case study');
+  const open=()=>{
+    const item=caseStudies[card.dataset.project]?.[currentLang]||caseStudies[card.dataset.project]?.vi;
+    if(!item)return;
+    document.querySelector('#caseEyebrow').textContent=item.eyebrow;
+    document.querySelector('#caseTitle').textContent=item.title;
+    document.querySelector('#caseSummary').textContent=item.summary;
+    document.querySelector('#caseRole').textContent=item.role;
+    document.querySelector('#caseFocus').textContent=item.focus;
+    caseDialog.showModal();
+  };
+  card.addEventListener('click',open);
+  card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+});
+document.querySelector('.case-close')?.addEventListener('click',()=>caseDialog.close());
+caseDialog?.addEventListener('click',e=>{if(e.target===caseDialog)caseDialog.close();});
+
+if(window.gsap && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  gsap.to('.hero-ribbon-band',{xPercent:2.5,duration:8,repeat:-1,yoyo:true,ease:'sine.inOut'});
+  gsap.to('.hero-ribbon',{xPercent:5,duration:7,repeat:-1,yoyo:true,ease:'sine.inOut',stagger:.45});
+  gsap.to('.art-orbit',{rotation:360,duration:70,repeat:-1,ease:'none'});
+  gsap.to('.band-slashes',{x:14,duration:2.8,repeat:-1,yoyo:true,ease:'sine.inOut'});
+  gsap.to('.hero-art',{y:42,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:1}});
+  gsap.to('.contact-ribbon',{xPercent:-12,ease:'none',scrollTrigger:{trigger:'.contact-section',start:'top bottom',end:'bottom top',scrub:1}});
+  gsap.utils.toArray('.project-visual').forEach(el=>gsap.to(el,{backgroundPosition:'50% 100%',ease:'none',scrollTrigger:{trigger:el,start:'top bottom',end:'bottom top',scrub:1}}));
+}
