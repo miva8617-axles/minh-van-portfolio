@@ -9,3 +9,63 @@
 @media(max-width:900px){.desktop-nav{gap:16px;margin-right:18px}.hero{min-height:auto;padding-top:150px;padding-bottom:35px}.hero-grid{grid-template-columns:1fr;gap:36px}.hero-copy{max-width:680px}.hero-art{height:390px}.hero-title{font-size:clamp(88px,17vw,145px)}.hero-ribbon-band{top:95px;height:110px}.intro-layout{gap:40px}.capability-grid{grid-template-columns:1fr 1fr}.capability:nth-child(2){border-right:0}.capability:nth-child(-n+2){border-bottom:1px solid var(--line)}.capability:nth-child(3){padding-left:0}.timeline-item{grid-template-columns:170px 1fr;gap:25px}.toolkit-layout{gap:40px}}
 @media(max-width:640px){.site-header{height:70px}.desktop-nav{display:none}.header-actions{gap:8px}.header-cta{padding:10px 12px;gap:10px;font-size:9px}.menu-toggle{display:block}.hero{padding-top:130px}.hero-ribbon-band{top:82px;height:90px;left:-15%;width:130%;transform:rotate(-5deg) scale(.9);transform-origin:left top}.band-slashes{font-size:19px;right:14%}.hero-title{font-size:clamp(76px,21vw,120px);letter-spacing:-2px;margin-top:28px}.hero-role{font-size:9px;letter-spacing:1.1px}.hero-intro{font-size:12px}.hero-meta{gap:22px;margin-top:40px}.hero-meta strong{font-size:27px}.hero-art{height:290px}.ribbon-back{top:32%;height:80px}.ribbon-mid{top:40%;height:68px}.ribbon-front{top:48%;height:54px}.art-monogram{font-size:66px;right:22px;bottom:45px}.hero-bottomline{font-size:7px}.intro-section,.work-section,.experience-section,.toolkit-section{padding-top:80px;padding-bottom:75px}.intro-layout,.toolkit-layout{grid-template-columns:1fr;gap:24px}.section-heading{font-size:clamp(46px,13vw,68px)}.capability-grid{margin-top:48px}.capability{min-height:205px;padding:18px 10px 22px 0}.capability:not(:first-child){padding-left:12px}.capability:nth-child(3){padding-left:0}.capability h3{font-size:11px}.capability p{font-size:10px}.section-top{display:block}.section-side-note{margin-top:22px}.project-list{grid-template-columns:1fr;gap:8px}.project-large{grid-column:auto}.project-visual,.project-large .project-visual{height:250px}.visual-word{font-size:76px}.pffc-word,.football-word{font-size:49px}.pffc-ball{width:82px;height:82px;right:9%}.experience-heading{margin-bottom:38px}.experience-stamp{display:none}.timeline-item{grid-template-columns:1fr;gap:9px;padding:24px 0}.timeline-content{padding-left:30px}.timeline-content h3{font-size:15px}.timeline-content p{font-size:10px}.toolkit-layout{margin-top:28px}.contact-section{padding-top:78px}.contact-ribbon{top:80px;width:110%;right:-40%;height:120px}.contact-title{font-size:clamp(56px,16vw,90px)}.contact-bottom{display:block;margin-top:42px}.social-links{margin-top:32px;max-width:260px}.site-footer{gap:14px;flex-wrap:wrap;font-size:7px}.site-footer span:nth-child(2){display:none}.mobile-nav{display:flex;position:fixed;z-index:24;top:70px;left:0;right:0;padding:22px var(--pad);background:rgba(255,255,255,.98);border-bottom:1px solid var(--line);box-shadow:0 16px 30px rgba(23,23,23,.08);flex-direction:column;gap:18px;transform:translateY(-140%);transition:transform .35s}.mobile-nav.open{transform:translateY(0)}.mobile-nav a{font-size:12px;text-transform:uppercase;letter-spacing:1px;font-weight:800;color:var(--ink)}.hero-actions{gap:20px}.btn{gap:18px;padding:13px 14px;font-size:9px}.case-detail-grid{grid-template-columns:1fr}.editor-panel{right:10px;bottom:10px;width:calc(100vw - 20px)}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1!important;transform:none!important}.hero-ribbon,.art-orbit{animation:none!important}}
+
+
+/* MINH VAN® — SPORTY EXECUTIVE / WHITE · RED · BLACK */
+:root{
+ --bg:#f5f6f7;--panel:#fff;--panel2:#eceef0;--text:#171717;--muted:#666a70;
+ --line:#d5d7da;--red:#b5121b;--red2:#e0202b;--silver:#c9cdd1;color-scheme:light;
+}
+html,body{background:#f5f6f7;color:#171717}
+body:after{opacity:.025}
+.noise{background:radial-gradient(circle at 78% 10%,rgba(181,18,27,.055),transparent 28%)}
+.scroll-progress{background:linear-gradient(90deg,#171717,#b5121b 48%,#c9cdd1)}
+.site-header{background:rgba(255,255,255,.90);border-bottom:1px solid rgba(23,23,23,.12);box-shadow:0 5px 24px rgba(23,23,23,.035)}
+.brand-mark{color:#171717}.brand-caption{color:#777b80}
+.desktop-nav a{color:#555a60}.desktop-nav a:hover{color:#b5121b}
+.lang-toggle{border-color:#c7c9cc;color:#171717;background:#fff}
+.header-cta{background:#b5121b;color:#fff}.header-cta:hover{background:#8f0d15}
+.menu-toggle span{background:#171717}
+.hero{background:linear-gradient(180deg,#fff 0%,#f5f6f7 100%);isolation:isolate}
+.hero:before{content:"";position:absolute;z-index:-1;pointer-events:none;left:0;right:0;top:91px;height:5px;background:linear-gradient(90deg,#b5121b 0%,#b5121b 43%,#171717 43%,#171717 72%,#c9cdd1 72%,#f0f1f3 100%);opacity:.9}
+.eyebrow,.section-kicker{color:#777b80}.status-dot{background:#b5121b;box-shadow:0 0 0 4px rgba(181,18,27,.1)}
+.hero-title{color:#171717}.title-outline{-webkit-text-stroke:1.4px #b5121b}
+.hero-role{color:#171717}.red-slash{background:#b5121b}.hero-intro{color:#555a60}
+.btn-primary{background:#b5121b;color:#fff;box-shadow:0 10px 26px rgba(181,18,27,.16)}
+.btn-primary:hover{background:#94101a;box-shadow:0 14px 30px rgba(181,18,27,.22)}
+.text-link{color:#34373b}.hero-meta strong{color:#171717}.hero-meta span{color:#777b80}
+.hero-art{background:linear-gradient(145deg,#fff 0%,#e7e9eb 48%,#f8f8f8 100%);border:1px solid #d2d5d8;box-shadow:0 22px 55px rgba(23,23,23,.10)}
+.hero-art:before{background:linear-gradient(135deg,transparent 44%,rgba(181,18,27,.10) 44.2%,transparent 44.7%),linear-gradient(35deg,transparent 62%,rgba(23,23,23,.08) 62.2%,transparent 62.7%)}
+.art-index{color:#777b80}.art-orbit{border-color:rgba(23,23,23,.13)}.orbit-two{border-color:rgba(181,18,27,.24)}
+.ribbon-back{background:linear-gradient(90deg,#171717 0%,#777c82 24%,#e6e8ea 42%,#3a3d42 64%,#171717 100%);filter:drop-shadow(0 14px 12px rgba(23,23,23,.20))}
+.ribbon-mid{background:linear-gradient(90deg,#65070d 0%,#b5121b 28%,#ef2935 48%,#9d111a 70%,#171717 100%)}
+.ribbon-front{background:linear-gradient(90deg,#171717 0%,#4c5055 23%,#d8dbde 46%,#fff 53%,#8b9096 75%,#171717 100%)}
+.ribbon-stripes i{background:#fff}.art-monogram{color:rgba(23,23,23,.08)}.art-monogram span{color:rgba(181,18,27,.19)}
+.art-bottom{color:#777b80}.art-cross:before,.art-cross:after{background:#777b80}
+.hero-bottomline{border-color:#d5d7da;color:#777b80}.hero-bottomline b{color:#b5121b}
+.intro-section,.experience-section,.toolkit-section{background:#f5f6f7}
+.section-heading{color:#171717}.section-heading em{-webkit-text-stroke:1px #aeb2b7}
+.intro-text{color:#555a60}.inline-link{border-color:#bfc2c6;color:#171717}.inline-link b{color:#b5121b}
+.capability-grid{border-color:#d5d7da}.capability{border-color:#d5d7da}
+.cap-number,.project-arrow,.timeline-index{color:#b5121b}.cap-icon{color:#b5121b}
+.capability h3,.project-info h3,.timeline-content h3{color:#171717}
+.capability p,.project-info p,.timeline-content p{color:#555a60}
+.work-section{background:#eceef0;border-top:1px solid #d8dade;border-bottom:1px solid #d8dade}
+.section-side-note{color:#62666c}.project-visual{border-color:#c8cbd0;box-shadow:0 12px 30px rgba(23,23,23,.08)}
+.visual-capri{background:linear-gradient(120deg,#171717 0%,#34373c 55%,#171717 100%)}
+.visual-capri:before{background:linear-gradient(120deg,#65070d,#b5121b 45%,#3c080d 75%)}
+.visual-pffc{background:radial-gradient(circle at 78% 52%,#7f1420,#242327 44%,#171717 80%)}
+.visual-football{background:linear-gradient(135deg,#171717,#36393e 48%,#171717)}
+.project-info{border-color:#c8cbd0}.project-type{color:#686d73}.project-disclaimer{color:#777b80}
+.experience-stamp{border-color:#c4c7cb;color:#777b80;background:#fff}.experience-stamp b{color:#b5121b}
+.timeline,.timeline-item,.tool-group,.toolkit-section{border-color:#d5d7da}
+.timeline-date,.timeline-content h4,.tool-group h3{color:#686d73}
+.tag-row span,.tool-pills span{border-color:#c9ccd0;color:#41464c;background:#fff}
+.contact-section{background:#171717;color:#f5f6f7;border-top:5px solid #b5121b}
+.contact-ribbon{opacity:.34}.contact-title{color:#fff}.contact-title em{color:#e0202b}
+.contact-bottom p{color:#c1c4c8}.email-link{color:#fff}.email-link span,.social-links span{color:#e0202b}
+.social-links a{border-color:#45484d;color:#fff}.site-footer{border-color:#45484d;color:#b5b8bd}
+.site-footer a{color:#fff}.site-footer b{color:#e0202b}
+.mobile-nav{background:rgba(255,255,255,.98);border-bottom:1px solid #d5d7da;box-shadow:0 16px 30px rgba(23,23,23,.08)}
+.mobile-nav a{color:#171717}.mobile-nav a:hover{color:#b5121b}
+@media(max-width:640px){.hero:before{top:78px;height:4px}.hero-art{background:linear-gradient(145deg,#fff,#e7e9eb)}.mobile-nav{background:rgba(255,255,255,.98)}}
